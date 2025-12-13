@@ -1,1 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CV - Mohamed Sayed</title>
+  <style>
+    :root{--bg:#f6f7fb;--card:#ffffff;--accent:#0b5ed7;--muted:#6b7280}
+    *{box-sizing:border-box}
+    body{font-family:Arial, sans-serif;direction:ltr;background:var(--bg);margin:0;padding:24px;color:#111}
+    .container{max-width:900px;margin:0 auto}
+    .card{background:var(--card);border-radius:12px;box-shadow:0 6px 20px rgba(11,78,135,0.06);overflow:hidden}
+    header{display:flex;gap:20px;align-items:center;padding:28px}
+    .avatar{width:110px;height:110px;border-radius:12px;background:linear-gradient(135deg,#e6f0ff,#f0f6ff);display:flex;align-items:center;justify-content:center;font-weight:700;color:var(--accent);font-size:28px}
+    .meta h1{margin:0;font-size:22px}
+    .meta p{margin:6px 0 0;color:var(--muted)}
 
+    .content{display:grid;grid-template-columns:1fr 320px;gap:24px;padding:24px}
+    .section{padding:12px 0;border-bottom:1px solid #f1f5f9}
+    h2{margin:0 0 10px;font-size:16px;color:var(--accent)}
+    ul{padding:0;margin:0;list-style:none}
+    li{margin-bottom:8px}
+
+    .sidebar{background:linear-gradient(180deg,#fbfdff,#ffffff);padding:20px;border-radius:8px;height:100%}
+    .label{font-size:13px;color:var(--muted);margin-bottom:6px}
+
+    form{display:flex;flex-direction:column;gap:10px}
+    input[type=text],input[type=email],textarea{padding:10px;border-radius:8px;border:1px solid #e6eef8;font-size:14px}
+    textarea{min-height:110px;resize:vertical}
+    button{background:var(--accent);color:#fff;padding:10px 14px;border:none;border-radius:8px;font-weight:600;cursor:pointer}
+
+    footer{padding:14px 24px;background:#fafcff;text-align:center;color:var(--muted);font-size:14px;border-top:1px solid #f1f5f9}
+
+    @media (max-width:880px){
+      .content{grid-template-columns:1fr}
+      header{flex-direction:column;align-items:flex-start}
+      .avatar{width:90px;height:90px}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+
+      <header>
+        <div class="avatar">MS</div>
+        <div class="meta">
+          <h1>Mohamed Sayed — Fullstack Developer</h1>
+          <p>Frontend & Backend Developer | Django, Python, JavaScript</p>
+          <p style="margin-top:6px;color:var(--muted);font-size:13px">Location: Cairo • Phone: 01X-XXXX-XXXX • Email: you@example.com</p>
+        </div>
+      </header>
+
+      <div class="content">
+
+        <div>
+          <div class="section">
+            <h2>Profile</h2>
+            <p>Fullstack Developer with experience in building web applications using Django and Django REST Framework. Skilled in designing responsive UI using HTML, CSS, and JavaScript, and connecting it to backend APIs.</p>
+          </div>
+
+          <div class="section">
+            <h2>Experience</h2>
+            <ul>
+              <li><strong>Fullstack Developer — Startup</strong><br/><small class="label">2024 - Present</small>
+                <p style="margin:6px 0 0;color:var(--muted)">Developing and deploying full web systems, building REST APIs, integrating databases, and improving performance.</p>
+              </li>
+              <li><strong>Web Developer — Graduation Project</strong><br/><small class="label">2023</small>
+                <p style="margin:6px 0 0;color:var(--muted)">Developed a Financial APIs System using Django and tested endpoints using Postman.</p>
+              </li>
+            </ul>
+          </div>
+
+          <div class="section">
+            <h2>Projects</h2>
+            <ul>
+              <li><strong>Financial API System</strong> — Endpoints for users, transactions, reports + dashboard.</li>
+              <li><strong>Trading Platform</strong> — HTML/CSS/JS frontend connected to Django backend.</li>
+            </ul>
+          </div>
+
+          <div class="section">
+            <h2>Education</h2>
+            <ul>
+              <li>Faculty of Computer Science — Arab Open University</li>
+            </ul>
+          </div>
+
+          <div class="section">
+            <h2>Skills</h2>
+            <ul>
+              <li>Python / Django / DRF</li>
+              <li>HTML, CSS, JavaScript</li>
+              <li>REST APIs, Git, Postman</li>
+            </ul>
+          </div>
+        </div>
+
+        <aside class="sidebar">
+          <div class="section" style="border-bottom:none;padding-bottom:0;margin-bottom:14px">
+            <h2>Contact Me</h2>
+            <p class="label">Fill this form if you want to contact me:</p>
+
+            <form action="mailto:you@example.com" method="post" enctype="text/plain">
+              <label class="label">Name</label>
+              <input type="text" name="Name" placeholder="Your name" required>
+
+              <label class="label">Email</label>
+              <input type="email" name="Email" placeholder="your@email.com" required>
+
+              <label class="label">Message</label>
+              <textarea name="Message" placeholder="Write your message here" required></textarea>
+
+              <input type="hidden" name="subject" value="Message from CV Page">
+              <button type="submit">Send Message</button>
+            </form>
+
+            <p style="font-size:13px;color:var(--muted);margin-top:10px">Note: This form opens the email app of the sender (via mailto). For backend sending or saving messages, we need an API or external service.</p>
+          </div>
+
+          <div class="section">
+            <h2>Links</h2>
+            <ul>
+              <li><a href="#" onclick="return false">GitHub</a></li>
+              <li><a href="#" onclick="return false">LinkedIn</a></li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+
+      <footer>
+         publishable version — edit name, email, and links before uploading.
+      </footer>
+    </div>
+  </div>
+</body>
+</html>
